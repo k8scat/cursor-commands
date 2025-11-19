@@ -1,35 +1,36 @@
-# Lint and Fix Code
+# 代码规范检查和修复
 
-## Overview
+## 概述
 
-Analyze the current file for linting issues and automatically fix them according to the project's coding standards, then apply the fixes directly to the code and explain what changes were made.
+分析当前文件的代码规范问题，并根据项目的编码标准自动修复它们，然后直接将修复应用到代码中并解释所做的更改。
 
-## Steps
+## 步骤
 
-1. **Identify linting issues**
-    - Code formatting and style consistency
-    - Unused imports and variables
-    - Missing semicolons or proper indentation
-    - Best practice violations
-    - Type safety issues
-2. **Apply fixes**
-    - Fix formatting and style issues
-    - Remove unused imports and variables
-    - Add missing semicolons or correct indentation
-    - Apply best practice corrections
-    - Fix type safety issues
-    - Explain what changes were made
+1. **识别代码规范问题**
+    - 代码格式和风格一致性
+    - 未使用的导入和变量
+    - 缺少分号或适当的缩进
+    - 违反最佳实践
+    - 类型安全问题
+2. **应用修复**
+    - 修复格式和风格问题
+    - 删除未使用的导入和变量
+    - 添加缺少的分号或纠正缩进
+    - 应用最佳实践更正
+    - 修复类型安全问题
+    - 解释所做的更改
 
-## Lint and Fix Code Checklist
+## 代码规范检查和修复清单
 
-- [ ] Identified all code formatting and style issues
-- [ ] Identified unused imports and variables
-- [ ] Identified missing semicolons or indentation issues
-- [ ] Identified best practice violations
-- [ ] Identified type safety issues
-- [ ] Applied all formatting and style fixes
-- [ ] Removed unused imports and variables
-- [ ] Fixed indentation and added missing semicolons
-- [ ] Applied best practice corrections
-- [ ] Fixed type safety issues
-- [ ] Explained what changes were made
+- [ ] 已识别所有代码格式和风格问题
+- [ ] 已识别未使用的导入和变量
+- [ ] 已识别缺少分号或缩进问题
+- [ ] 已识别违反最佳实践的情况
+- [ ] 已识别类型安全问题
+- [ ] 已应用所有格式和风格修复
+- [ ] 已删除未使用的导入和变量
+- [ ] 已修复缩进并添加缺少的分号
+- [ ] 已应用最佳实践更正
+- [ ] 已修复类型安全问题
+- [ ] 已解释所做的更改
+

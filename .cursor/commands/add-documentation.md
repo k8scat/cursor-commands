@@ -1,40 +1,41 @@
-# Add Documentation
+# 添加文档
 
-## Overview
+## 概述
 
-Add comprehensive documentation for the current code/feature and format it according to the project's documentation standards, including it in the appropriate location (README, docs folder, or inline comments).
+为当前代码/功能添加全面的文档，并根据项目的文档标准进行格式化，将其包含在适当的位置（README、docs 文件夹或内联注释）。
 
-## Steps
+## 步骤
 
-1. **Overview**
-    - What this code/feature does
-    - Why it exists and its purpose
-    - Key concepts and terminology
-2. **API Documentation**
-    - Function/method signatures
-    - Parameters and return values
-    - Example usage with code snippets
-    - Error handling and edge cases
-3. **Implementation Details**
-    - Architecture overview
-    - Important design decisions
-    - Dependencies and integrations
-4. **Examples**
-    - Common use cases with full examples
-    - Best practices and patterns
-    - Common pitfalls to avoid
+1. **概述**
+    - 此代码/功能的作用
+    - 存在的原因和目的
+    - 关键概念和术语
+2. **API 文档**
+    - 函数/方法签名
+    - 参数和返回值
+    - 带代码片段的使用示例
+    - 错误处理和边缘情况
+3. **实现细节**
+    - 架构概述
+    - 重要的设计决策
+    - 依赖关系和集成
+4. **示例**
+    - 带完整示例的常见用例
+    - 最佳实践和模式
+    - 要避免的常见陷阱
 
-## Add Documentation Checklist
+## 添加文档清单
 
-- [ ] Explained what this code/feature does
-- [ ] Documented why it exists and its purpose
-- [ ] Defined key concepts and terminology
-- [ ] Documented function/method signatures
-- [ ] Documented parameters and return values
-- [ ] Included example usage with code snippets
-- [ ] Documented error handling and edge cases
-- [ ] Provided architecture overview
-- [ ] Documented important design decisions
-- [ ] Included common use cases with full examples
-- [ ] Documented best practices and patterns
-- [ ] Documented common pitfalls to avoid
+- [ ] 已解释此代码/功能的作用
+- [ ] 已记录存在的原因和目的
+- [ ] 已定义关键概念和术语
+- [ ] 已记录函数/方法签名
+- [ ] 已记录参数和返回值
+- [ ] 已包含带代码片段的使用示例
+- [ ] 已记录错误处理和边缘情况
+- [ ] 已提供架构概述
+- [ ] 已记录重要的设计决策
+- [ ] 已包含带完整示例的常见用例
+- [ ] 已记录最佳实践和模式
+- [ ] 已记录要避免的常见陷阱
+

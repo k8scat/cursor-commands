@@ -1,36 +1,37 @@
-# Fix Git Issues
+# 修复 Git 问题
 
-## Overview
+## 概述
 
-Help resolve common Git problems and conflicts with step-by-step commands and explanations for each situation.
+帮助解决常见的 Git 问题和冲突，为每种情况提供逐步命令和解释。
 
-## Steps
+## 步骤
 
-1. **Merge Conflicts**
-    - Analyze conflicting changes and their context
-    - Provide resolution strategies for different conflict types
-    - Suggest the best approach to preserve important changes
-    - Generate resolved code maintaining functionality
-2. **Branch Management**
-    - Help with branch cleanup and organization
-    - Suggest rebasing vs merging strategies
-    - Assist with cherry-picking specific commits
-    - Guide through complex branch operations
-3. **Commit History**
-    - Help with commit message improvements
-    - Assist with squashing and organizing commits
-    - Guide through interactive rebase operations
-    - Fix commit authorship and metadata
-4. **Repository Issues**
-    - Help recover from detached HEAD state
-    - Assist with undoing commits and changes
-    - Guide through stash management
-    - Resolve submodule and remote issues
+1. **合并冲突**
+    - 分析冲突的更改及其上下文
+    - 为不同的冲突类型提供解决策略
+    - 建议保留重要更改的最佳方法
+    - 生成解决后的代码并保持功能性
+2. **分支管理**
+    - 帮助分支清理和组织
+    - 建议变基与合并策略
+    - 协助精选特定提交
+    - 指导完成复杂的分支操作
+3. **提交历史**
+    - 帮助改进提交消息
+    - 协助压缩和组织提交
+    - 指导完成交互式变基操作
+    - 修复提交作者和元数据
+4. **仓库问题**
+    - 帮助从分离的 HEAD 状态恢复
+    - 协助撤销提交和更改
+    - 指导完成 stash 管理
+    - 解决子模块和远程问题
 
-## Git Issues Checklist
+## Git 问题清单
 
-- [ ] Problem identified and analyzed
-- [ ] Git commands provided with explanations
-- [ ] Resolution strategy validated
-- [ ] Changes tested and verified
-- [ ] Repository state clean and functional
+- [ ] 已识别和分析问题
+- [ ] 已提供带解释的 Git 命令
+- [ ] 已验证解决策略
+- [ ] 已测试和验证更改
+- [ ] 仓库状态清洁且功能正常
+

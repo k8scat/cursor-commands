@@ -1,29 +1,29 @@
-# Security Audit
+# 安全审计
 
-## Overview
+## 概述
 
-Comprehensive security review to identify and fix vulnerabilities in the
-codebase.
+全面的安全审查，以识别和修复代码库中的漏洞。
 
-## Steps
+## 步骤
 
-1. **Dependency audit**
-    - Check for known vulnerabilities
-    - Update outdated packages
-    - Review third-party dependencies
-2. **Code security review**
-    - Check for common vulnerabilities
-    - Review authentication/authorization
-    - Audit data handling practices
-3. **Infrastructure security**
-    - Review environment variables
-    - Check access controls
-    - Audit network security
+1. **依赖审计**
+    - 检查已知漏洞
+    - 更新过时的包
+    - 审查第三方依赖
+2. **代码安全审查**
+    - 检查常见漏洞
+    - 审查身份验证/授权
+    - 审计数据处理实践
+3. **基础设施安全**
+    - 审查环境变量
+    - 检查访问控制
+    - 审计网络安全
 
-## Security Checklist
+## 安全清单
 
-- [ ] Dependencies updated and secure
-- [ ] No hardcoded secrets
-- [ ] Input validation implemented
-- [ ] Authentication secure
-- [ ] Authorization properly configured
+- [ ] 依赖已更新且安全
+- [ ] 没有硬编码的秘密
+- [ ] 已实施输入验证
+- [ ] 身份验证安全
+- [ ] 授权配置正确
+

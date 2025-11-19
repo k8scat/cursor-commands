@@ -1,33 +1,33 @@
-# Address GitHub PR Comments
+# 处理 GitHub PR 评论
 
-## Overview
+## 概述
 
-Process outstanding reviewer feedback, apply required fixes, and draft clear
-responses for each GitHub pull-request comment.
+处理未解决的审查者反馈，应用必要的修复，并为每个 GitHub 拉取请求评论起草清晰的回复。
 
-## Steps
+## 步骤
 
-1. **Sync and audit comments**
-    - Pull the latest branch changes
-    - Open the PR conversation view and read every unresolved comment
-    - Group comments by affected files or themes
-2. **Plan resolutions**
-    - List the requested code edits for each thread
-    - Identify clarifications or additional context you must provide
-    - Note any dependencies or blockers before implementing changes
-3. **Implement fixes**
-    - Apply targeted updates addressing one comment thread at a time
-    - Run relevant tests or linters after impactful changes
-    - Stage changes with commits that reference the addressed feedback
-4. **Draft responses**
-    - Summarize the action taken or reasoning provided for each comment
-    - Link to commits or lines when clarification helps reviewers verify
-    - Highlight any remaining questions or follow-up needs
+1. **同步和审计评论**
+    - 拉取最新的分支更改
+    - 打开 PR 对话视图并阅读每个未解决的评论
+    - 按受影响的文件或主题对评论进行分组
+2. **规划解决方案**
+    - 列出每个讨论串请求的代码编辑
+    - 识别您必须提供的澄清或额外上下文
+    - 注意实施更改前的任何依赖关系或阻塞项
+3. **实施修复**
+    - 一次处理一个评论讨论串，应用有针对性的更新
+    - 在有影响的更改后运行相关测试或代码检查工具
+    - 使用引用已处理反馈的提交来暂存更改
+4. **起草回复**
+    - 总结针对每个评论采取的行动或提供的理由
+    - 在澄清有助于审查者验证时链接到提交或代码行
+    - 突出显示任何剩余的问题或后续需求
 
-## Response Checklist
+## 回复清单
 
-- [ ] All reviewer comments acknowledged
-- [ ] Required code changes implemented and tested
-- [ ] Clarifying explanations prepared for nuanced threads
-- [ ] Follow-up items documented or escalated
-- [ ] PR status updated for reviewers
+- [ ] 已确认所有审查者评论
+- [ ] 已实施并测试所需的代码更改
+- [ ] 已为细微的讨论串准备澄清说明
+- [ ] 已记录或上报后续事项
+- [ ] 已为审查者更新 PR 状态
+

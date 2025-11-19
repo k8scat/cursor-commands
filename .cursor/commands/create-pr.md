@@ -1,30 +1,30 @@
-# Create PR
+# 创建 PR
 
-## Overview
+## 概述
 
-Create a well-structured pull request with proper description, labels, and
-reviewers.
+创建一个结构良好的拉取请求，包含适当的描述、标签和审查者。
 
-## Steps
+## 步骤
 
-1. **Prepare branch**
-    - Ensure all changes are committed
-    - Push branch to remote
-    - Verify branch is up to date with main
-2. **Write PR description**
-    - Summarize changes clearly
-    - Include context and motivation
-    - List any breaking changes
-    - Add screenshots if UI changes
-3. **Set up PR**
-    - Create PR with descriptive title
-    - Add appropriate labels
-    - Assign reviewers
-    - Link related issues
+1. **准备分支**
+    - 确保所有更改已提交
+    - 将分支推送到远程
+    - 验证分支与主分支保持同步
+2. **编写 PR 描述**
+    - 清晰地总结更改
+    - 包含上下文和动机
+    - 列出任何破坏性更改
+    - 如果有 UI 更改，添加截图
+3. **设置 PR**
+    - 创建具有描述性标题的 PR
+    - 添加适当的标签
+    - 分配审查者
+    - 链接相关问题
 
-## PR Template
+## PR 模板
 
-- [ ] Feature A
-- [ ] Bug fix B
-- [ ] Unit tests pass
-- [ ] Manual testing completed
+- [ ] 功能 A
+- [ ] 错误修复 B
+- [ ] 单元测试通过
+- [ ] 手动测试完成
+

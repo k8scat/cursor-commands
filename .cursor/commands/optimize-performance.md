@@ -1,35 +1,36 @@
-# Optimize Performance
+# 优化性能
 
-## Overview
+## 概述
 
-Analyze the current code for performance bottlenecks and provide optimization recommendations, focusing on measurable improvements while maintaining code quality and readability.
+分析当前代码的性能瓶颈并提供优化建议，专注于可衡量的改进，同时保持代码质量和可读性。
 
-## Steps
+## 步骤
 
-1. **Performance Analysis**
-    - Identify slow algorithms and inefficient data structures
-    - Find memory leaks and excessive allocations
-    - Detect unnecessary computations and redundant operations
-    - Analyze database queries and API calls
-2. **Optimization Strategies**
-    - Suggest algorithm improvements and better data structures
-    - Recommend caching strategies where appropriate
-    - Propose lazy loading and pagination solutions
-    - Identify opportunities for parallel processing
-3. **Implementation**
-    - Provide optimized code with explanations
-    - Include performance impact estimates
-    - Suggest profiling and monitoring approaches
-    - Consider trade-offs between performance and maintainability
+1. **性能分析**
+    - 识别缓慢的算法和低效的数据结构
+    - 查找内存泄漏和过度分配
+    - 检测不必要的计算和冗余操作
+    - 分析数据库查询和 API 调用
+2. **优化策略**
+    - 建议算法改进和更好的数据结构
+    - 在适当的地方推荐缓存策略
+    - 提出延迟加载和分页解决方案
+    - 识别并行处理的机会
+3. **实施**
+    - 提供带解释的优化代码
+    - 包含性能影响估计
+    - 建议性能分析和监控方法
+    - 考虑性能与可维护性之间的权衡
 
-## Optimize Performance Checklist
+## 优化性能清单
 
-- [ ] Identified slow algorithms and inefficient data structures
-- [ ] Found memory leaks and excessive allocations
-- [ ] Detected unnecessary computations and redundant operations
-- [ ] Analyzed database queries and API calls
-- [ ] Suggested algorithm improvements and better data structures
-- [ ] Recommended caching strategies where appropriate
-- [ ] Provided optimized code with explanations
-- [ ] Included performance impact estimates
-- [ ] Considered trade-offs between performance and maintainability
+- [ ] 已识别缓慢的算法和低效的数据结构
+- [ ] 已查找内存泄漏和过度分配
+- [ ] 已检测不必要的计算和冗余操作
+- [ ] 已分析数据库查询和 API 调用
+- [ ] 已建议算法改进和更好的数据结构
+- [ ] 在适当的地方推荐了缓存策略
+- [ ] 已提供带解释的优化代码
+- [ ] 已包含性能影响估计
+- [ ] 已考虑性能与可维护性之间的权衡
+

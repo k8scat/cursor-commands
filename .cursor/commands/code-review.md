@@ -1,58 +1,55 @@
-# Code Review
+# 代码审查
 
-## Overview
+## 概述
 
-Perform a thorough code review that verifies functionality, maintainability, and
-security before approving a change. Focus on architecture, readability,
-performance implications, and provide actionable suggestions for improvement.
+在批准更改之前执行彻底的代码审查，验证功能性、可维护性和安全性。关注架构、可读性、性能影响，并提供可操作的改进建议。
 
-## Steps
+## 步骤
 
-1. **Understand the change**
-    - Read the PR description and related issues for context
-    - Identify the scope of files and features impacted
-    - Note any assumptions or questions to clarify with the author
-2. **Validate functionality**
-    - Confirm the code delivers the intended behavior
-    - Exercise edge cases or guard conditions mentally or by running locally
-    - Check error handling paths and logging for clarity
-3. **Assess quality**
-    - Ensure functions are focused, names are descriptive, and code is readable
-    - Watch for duplication, dead code, or missing tests
-    - Verify documentation and comments reflect the latest changes
-4. **Review security and risk**
-    - Look for injection points, insecure defaults, or missing validation
-    - Confirm secrets or credentials are not exposed
-    - Evaluate performance or scalability impacts of the change
+1. **理解变更**
+    - 阅读 PR 描述和相关问题以了解上下文
+    - 识别受影响的文件和功能范围
+    - 注意需要与作者澄清的任何假设或问题
+2. **验证功能**
+    - 确认代码实现了预期的行为
+    - 在心理上或通过本地运行来测试边缘情况或保护条件
+    - 检查错误处理路径和日志记录的清晰性
+3. **评估质量**
+    - 确保函数专注、命名具有描述性且代码可读
+    - 注意重复、死代码或缺失的测试
+    - 验证文档和注释反映了最新的更改
+4. **审查安全性和风险**
+    - 查找注入点、不安全的默认值或缺失的验证
+    - 确认秘密或凭证未暴露
+    - 评估更改的性能或可扩展性影响
 
-## Review Checklist
+## 审查清单
 
-### Functionality
+### 功能性
 
-- [ ] Intended behavior works and matches requirements
-- [ ] Edge cases handled gracefully
-- [ ] Error handling is appropriate and informative
+- [ ] 预期行为有效并符合要求
+- [ ] 边缘情况得到优雅处理
+- [ ] 错误处理适当且信息丰富
 
-### Code Quality
+### 代码质量
 
-- [ ] Code structure is clear and maintainable
-- [ ] No unnecessary duplication or dead code
-- [ ] Tests/documentation updated as needed
+- [ ] 代码结构清晰且可维护
+- [ ] 没有不必要的重复或死代码
+- [ ] 测试/文档根据需要更新
 
-### Security & Safety
+### 安全与安全性
 
-- [ ] No obvious security vulnerabilities introduced
-- [ ] Inputs validated and outputs sanitized
-- [ ] Sensitive data handled correctly
+- [ ] 没有引入明显的安全漏洞
+- [ ] 输入已验证，输出已清理
+- [ ] 敏感数据处理正确
 
-## Additional Review Notes
+## 其他审查说明
 
-- Architecture and design decisions considered
-- Performance bottlenecks or regressions assessed
-- Coding standards and best practices followed
-- Resource management, error handling, and logging reviewed
-- Suggested alternatives, additional test cases, or documentation updates
-  captured
+- 考虑架构和设计决策
+- 评估性能瓶颈或退化
+- 遵循编码标准和最佳实践
+- 审查资源管理、错误处理和日志记录
+- 捕获建议的替代方案、额外的测试用例或文档更新
 
-Provide constructive feedback with concrete examples and actionable guidance for
-the author.
+为作者提供建设性的反馈，附带具体示例和可操作的指导。
+

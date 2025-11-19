@@ -1,41 +1,42 @@
-# Accessibility Audit
+# 无障碍审计
 
-## Overview
+## 概述
 
-Perform comprehensive accessibility (a11y) audit of the current UI code to ensure compliance with WCAG guidelines and provide an inclusive user experience.
+对当前 UI 代码执行全面的无障碍（a11y）审计，以确保符合 WCAG 指南并提供包容性的用户体验。
 
-## Steps
+## 步骤
 
-1. **WCAG Compliance**
-    - Check conformance to WCAG 2.1 guidelines (A, AA, AAA levels)
-    - Verify proper semantic HTML structure
-    - Ensure keyboard navigation support
-    - Review color contrast and visual accessibility
-2. **Screen Reader Support**
-    - Validate ARIA labels and descriptions
-    - Check heading hierarchy and structure
-    - Ensure form labels and error messages are accessible
-    - Review dynamic content announcements
-3. **Interactive Elements**
-    - Verify focus management and visible focus indicators
-    - Check tab order and keyboard shortcuts
-    - Ensure interactive elements are properly sized
-    - Review modal and dialog accessibility
-4. **Testing & Tools**
-    - Suggest automated accessibility testing tools
-    - Provide manual testing procedures
-    - Create accessibility test cases
-    - Recommend browser extensions and validators
-5. **Remediation**
-    - Provide specific code fixes for each issue
-    - Include ARIA attributes and semantic improvements
-    - Suggest alternative approaches for complex interactions
-    - Create accessible component patterns
+1. **WCAG 合规性**
+    - 检查是否符合 WCAG 2.1 指南（A、AA、AAA 级别）
+    - 验证适当的语义 HTML 结构
+    - 确保支持键盘导航
+    - 审查颜色对比度和视觉无障碍性
+2. **屏幕阅读器支持**
+    - 验证 ARIA 标签和描述
+    - 检查标题层次结构
+    - 确保表单标签和错误消息可访问
+    - 审查动态内容公告
+3. **交互元素**
+    - 验证焦点管理和可见焦点指示器
+    - 检查 Tab 顺序和键盘快捷键
+    - 确保交互元素尺寸适当
+    - 审查模态框和对话框的无障碍性
+4. **测试与工具**
+    - 建议自动化无障碍测试工具
+    - 提供手动测试程序
+    - 创建无障碍测试用例
+    - 推荐浏览器扩展和验证器
+5. **修复**
+    - 为每个问题提供具体的代码修复
+    - 包含 ARIA 属性和语义改进
+    - 为复杂交互建议替代方法
+    - 创建无障碍组件模式
 
-## Accessibility Audit Checklist
+## 无障碍审计清单
 
-- [ ] WCAG compliance verified
-- [ ] Screen reader support validated
-- [ ] Interactive elements accessible
-- [ ] Testing tools recommended
-- [ ] Remediation code provided with examples
+- [ ] 已验证 WCAG 合规性
+- [ ] 已验证屏幕阅读器支持
+- [ ] 交互元素可访问
+- [ ] 已推荐测试工具
+- [ ] 已提供带示例的修复代码
+

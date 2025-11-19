@@ -1,29 +1,29 @@
-# Light Review Existing Diffs
+# 快速审查现有差异
 
-## Overview
+## 概述
 
-Perform a quick quality pass on current diffs to surface risky areas, ensure
-polish, and flag follow-up actions for deeper review.
+对当前差异执行快速质量检查，以发现有风险的区域，确保完善并标记需要深入审查的后续操作。
 
-## Steps
+## 步骤
 
-1. **Scan recent changes**
-    - List open branches or pending commits requiring review
-    - Skim side-by-side diffs focusing on new or modified files
-    - Note files or modules with large or complex edits
-2. **Assess quality signals**
-    - Watch for TODOs, debug code, or commented blocks needing cleanup
-    - Verify naming, formatting, and imports follow project standards
-    - Check that tests or documentation were updated when behavior changed
-3. **Flag next actions**
-    - Mark sections that warrant full review or pair programming
-    - Capture questions or uncertainties to raise with the author
-    - Document any quick fixes you can apply immediately
+1. **扫描最近的更改**
+    - 列出需要审查的开放分支或待处理提交
+    - 快速浏览并排差异，关注新增或修改的文件
+    - 注意有大型或复杂编辑的文件或模块
+2. **评估质量信号**
+    - 注意需要清理的 TODO、调试代码或注释块
+    - 验证命名、格式和导入是否遵循项目标准
+    - 检查当行为改变时测试或文档是否已更新
+3. **标记下一步行动**
+    - 标记需要全面审查或结对编程的部分
+    - 捕获要向作者提出的问题或不确定性
+    - 记录您可以立即应用的任何快速修复
 
-## Review Checklist
+## 审查清单
 
-- [ ] High-risk files identified
-- [ ] Debugging artifacts removed or flagged
-- [ ] Style and conventions validated
-- [ ] Tests/docs updates confirmed or requested
-- [ ] Follow-up items recorded for deeper review
+- [ ] 已识别高风险文件
+- [ ] 已移除或标记调试工件
+- [ ] 已验证风格和约定
+- [ ] 已确认或请求测试/文档更新
+- [ ] 已记录需要深入审查的后续事项
+

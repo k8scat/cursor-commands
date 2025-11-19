@@ -1,42 +1,43 @@
-# Write Unit Tests
+# 编写单元测试
 
-## Overview
+## 概述
 
-Create comprehensive unit tests for the current code and generate the test file with proper imports and setup according to the project's testing conventions.
+为当前代码创建全面的单元测试，并根据项目的测试约定生成带有适当导入和设置的测试文件。
 
-## Steps
+## 步骤
 
-1. **Test Coverage**
-    - Test all public methods and functions
-    - Cover edge cases and error conditions
-    - Test both positive and negative scenarios
-    - Aim for high code coverage
-2. **Test Structure**
-    - Use the project's testing framework conventions
-    - Write clear, descriptive test names
-    - Follow the Arrange-Act-Assert pattern
-    - Group related tests logically
-3. **Test Cases to Include**
-    - Happy path scenarios
-    - Edge cases and boundary conditions
-    - Error handling and exception cases
-    - Mock external dependencies appropriately
-4. **Test Quality**
-    - Make tests independent and isolated
-    - Ensure tests are deterministic and repeatable
-    - Keep tests simple and focused on one thing
-    - Add helpful assertion messages
+1. **测试覆盖率**
+    - 测试所有公共方法和函数
+    - 覆盖边缘情况和错误条件
+    - 测试正面和负面场景
+    - 追求高代码覆盖率
+2. **测试结构**
+    - 使用项目的测试框架约定
+    - 编写清晰、描述性的测试名称
+    - 遵循准备-执行-断言模式
+    - 逻辑地组织相关测试
+3. **要包含的测试用例**
+    - 快乐路径场景
+    - 边缘情况和边界条件
+    - 错误处理和异常情况
+    - 适当地模拟外部依赖
+4. **测试质量**
+    - 使测试独立和隔离
+    - 确保测试是确定性和可重复的
+    - 保持测试简单并专注于一件事
+    - 添加有用的断言消息
 
-## Write Unit Tests Checklist
+## 编写单元测试清单
 
-- [ ] Tested all public methods and functions
-- [ ] Covered edge cases and error conditions
-- [ ] Tested both positive and negative scenarios
-- [ ] Used the project's testing framework conventions
-- [ ] Written clear, descriptive test names
-- [ ] Followed the Arrange-Act-Assert pattern
-- [ ] Included happy path scenarios
-- [ ] Included edge cases and boundary conditions
-- [ ] Mocked external dependencies appropriately
-- [ ] Made tests independent and isolated
-- [ ] Ensured tests are deterministic and repeatable
+- [ ] 已测试所有公共方法和函数
+- [ ] 已覆盖边缘情况和错误条件
+- [ ] 已测试正面和负面场景
+- [ ] 已使用项目的测试框架约定
+- [ ] 已编写清晰、描述性的测试名称
+- [ ] 已遵循准备-执行-断言模式
+- [ ] 已包含快乐路径场景
+- [ ] 已包含边缘情况和边界条件
+- [ ] 已适当地模拟外部依赖
+- [ ] 已使测试独立和隔离
+- [ ] 已确保测试是确定性和可重复的
+

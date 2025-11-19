@@ -1,38 +1,39 @@
-# Generate PR Description
+# 生成 PR 描述
 
-## Overview
+## 概述
 
-Create a comprehensive pull request description based on the changes in this branch and format it as proper markdown for use in a GitHub PR description.
+根据此分支中的更改创建全面的拉取请求描述，并将其格式化为适合在 GitHub PR 描述中使用的 markdown。
 
-## Steps
+## 步骤
 
-1. **Summary**
-    - Provide a clear, concise summary of what this PR accomplishes
-2. **Changes Made**
-    - List the key changes made in this PR
-    - Include both code and non-code changes
-    - Highlight any breaking changes
-3. **Testing**
-    - Describe how the changes were tested
-    - Include any new test cases added
-    - Note any manual testing performed
-4. **Related Issues**
-    - Link to any related issues or tickets
-    - Use closing keywords if this PR resolves issues
-5. **Additional Notes**
-    - Any deployment considerations
-    - Follow-up work required
-    - Notes for reviewers
+1. **摘要**
+    - 提供清晰、简洁的此 PR 完成内容摘要
+2. **所做更改**
+    - 列出此 PR 中所做的关键更改
+    - 包含代码和非代码更改
+    - 突出显示任何破坏性更改
+3. **测试**
+    - 描述如何测试更改
+    - 包含添加的任何新测试用例
+    - 注意执行的任何手动测试
+4. **相关问题**
+    - 链接到任何相关问题或工单
+    - 如果此 PR 解决问题，使用关闭关键字
+5. **其他说明**
+    - 任何部署注意事项
+    - 需要的后续工作
+    - 给审查者的说明
 
-## Generate PR Description Checklist
+## 生成 PR 描述清单
 
-- [ ] Provided clear, concise summary of what this PR accomplishes
-- [ ] Listed all key changes made in this PR
-- [ ] Highlighted any breaking changes
-- [ ] Described how the changes were tested
-- [ ] Included any new test cases added
-- [ ] Noted any manual testing performed
-- [ ] Linked to any related issues or tickets
-- [ ] Included any deployment considerations
-- [ ] Noted any follow-up work required
-- [ ] Formatted as proper markdown for GitHub PR
+- [ ] 已提供此 PR 完成内容的清晰、简洁摘要
+- [ ] 已列出此 PR 中所做的所有关键更改
+- [ ] 已突出显示任何破坏性更改
+- [ ] 已描述如何测试更改
+- [ ] 已包含添加的任何新测试用例
+- [ ] 已注意执行的任何手动测试
+- [ ] 已链接到任何相关问题或工单
+- [ ] 已包含任何部署注意事项
+- [ ] 已注意需要的任何后续工作
+- [ ] 已格式化为适合 GitHub PR 的 markdown
+

@@ -1,29 +1,29 @@
-# Fix Lint Issues
+# 修复代码规范问题
 
-## Overview
+## 概述
 
-Run project linters, apply fixes, and ensure the codebase meets formatting and
-style requirements before merging changes.
+运行项目代码检查工具，应用修复，并确保代码库在合并更改之前符合格式和风格要求。
 
-## Steps
+## 步骤
 
-1. **Execute linters**
-    - Run the standard lint command with autofix enabled if available
-    - Capture any remaining errors or warnings from the output
-    - Identify files requiring manual attention
-2. **Resolve findings**
-    - Apply targeted fixes, keeping edits minimal and idiomatic
-    - Refactor repeated issues such as unused variables or long functions
-    - Update configuration or suppressions only when justified
-3. **Verify cleanliness**
-    - Re-run the lint command to ensure a zero-issue result
-    - Spot-check key files for formatting and readability
-    - Stage the changes with clear commit messages when satisfied
+1. **执行代码检查工具**
+    - 如果可用，运行启用自动修复的标准检查命令
+    - 从输出中捕获任何剩余的错误或警告
+    - 识别需要手动处理的文件
+2. **解决发现的问题**
+    - 应用有针对性的修复，保持编辑最小化且符合习惯
+    - 重构重复问题，如未使用的变量或过长的函数
+    - 仅在合理的情况下更新配置或抑制
+3. **验证清洁度**
+    - 重新运行检查命令以确保零问题结果
+    - 抽查关键文件的格式和可读性
+    - 在满意时使用清晰的提交消息暂存更改
 
-## Lint Checklist
+## 代码规范清单
 
-- [ ] Linter executed with latest config
-- [ ] Autofix results reviewed
-- [ ] Manual issues resolved
-- [ ] Final lint run passes cleanly
-- [ ] Changes staged or ready for PR
+- [ ] 已使用最新配置执行代码检查工具
+- [ ] 已审查自动修复结果
+- [ ] 已解决手动问题
+- [ ] 最终检查运行顺利通过
+- [ ] 更改已暂存或准备好 PR
+

@@ -1,42 +1,43 @@
-# Security Review
+# 安全审查
 
-## Overview
+## 概述
 
-Perform a comprehensive security review of the current code and provide specific remediation steps with code examples for each security issue identified.
+对当前代码执行全面的安全审查，并为识别的每个安全问题提供带代码示例的具体修复步骤。
 
-## Steps
+## 步骤
 
-1. **Authentication & Authorization**
-    - Verify proper authentication mechanisms
-    - Check authorization controls and permission systems
-    - Review session management and token handling
-    - Ensure secure password policies and storage
-2. **Input Validation & Sanitization**
-    - Identify SQL injection vulnerabilities
-    - Check for XSS and CSRF attack vectors
-    - Validate all user inputs and API parameters
-    - Review file upload and processing security
-3. **Data Protection**
-    - Ensure sensitive data encryption at rest and in transit
-    - Check for data exposure in logs and error messages
-    - Review API responses for information leakage
-    - Verify proper secrets management
-4. **Infrastructure Security**
-    - Review dependency security and known vulnerabilities
-    - Check HTTPS configuration and certificate validation
-    - Analyze CORS policies and security headers
-    - Review environment variable and configuration security
+1. **身份验证与授权**
+    - 验证适当的身份验证机制
+    - 检查授权控制和权限系统
+    - 审查会话管理和令牌处理
+    - 确保安全的密码策略和存储
+2. **输入验证与清理**
+    - 识别 SQL 注入漏洞
+    - 检查 XSS 和 CSRF 攻击向量
+    - 验证所有用户输入和 API 参数
+    - 审查文件上传和处理安全性
+3. **数据保护**
+    - 确保敏感数据在静态和传输中加密
+    - 检查日志和错误消息中的数据暴露
+    - 审查 API 响应中的信息泄漏
+    - 验证适当的秘密管理
+4. **基础设施安全**
+    - 审查依赖安全性和已知漏洞
+    - 检查 HTTPS 配置和证书验证
+    - 分析 CORS 策略和安全头
+    - 审查环境变量和配置安全性
 
-## Security Review Checklist
+## 安全审查清单
 
-- [ ] Verified proper authentication mechanisms
-- [ ] Checked authorization controls and permission systems
-- [ ] Reviewed session management and token handling
-- [ ] Ensured secure password policies and storage
-- [ ] Identified SQL injection vulnerabilities
-- [ ] Checked for XSS and CSRF attack vectors
-- [ ] Validated all user inputs and API parameters
-- [ ] Ensured sensitive data encryption at rest and in transit
-- [ ] Checked for data exposure in logs and error messages
-- [ ] Reviewed dependency security and known vulnerabilities
-- [ ] Analyzed CORS policies and security headers
+- [ ] 已验证适当的身份验证机制
+- [ ] 已检查授权控制和权限系统
+- [ ] 已审查会话管理和令牌处理
+- [ ] 已确保安全的密码策略和存储
+- [ ] 已识别 SQL 注入漏洞
+- [ ] 已检查 XSS 和 CSRF 攻击向量
+- [ ] 已验证所有用户输入和 API 参数
+- [ ] 已确保敏感数据在静态和传输中加密
+- [ ] 已检查日志和错误消息中的数据暴露
+- [ ] 已审查依赖安全性和已知漏洞
+- [ ] 已分析 CORS 策略和安全头
+

@@ -1,37 +1,38 @@
-# Generate API Documentation
+# 生成 API 文档
 
-## Overview
+## 概述
 
-Create comprehensive API documentation for the current endpoints formatted as OpenAPI/Swagger specification or following the project's documentation standards.
+为当前端点创建全面的 API 文档，格式化为 OpenAPI/Swagger 规范或遵循项目的文档标准。
 
-## Steps
+## 步骤
 
-1. **API Overview**
-    - Service description and purpose
-    - Base URL and versioning information
-    - Authentication and authorization requirements
-    - Rate limiting and usage policies
-2. **Endpoint Documentation**
-    - HTTP method and URL path
-    - Request parameters (path, query, body)
-    - Request/response schemas with data types
-    - Example requests and responses
-    - Possible error codes and messages
-3. **Data Models**
-    - Define all data models and schemas
-    - Include field descriptions and constraints
-    - Show relationships between models
-    - Provide example payloads
-4. **Usage Examples**
-    - Common use case scenarios
-    - SDK and client library examples
-    - CURL command examples
-    - Error handling examples
+1. **API 概述**
+    - 服务描述和目的
+    - 基础 URL 和版本信息
+    - 身份验证和授权要求
+    - 速率限制和使用策略
+2. **端点文档**
+    - HTTP 方法和 URL 路径
+    - 请求参数（路径、查询、正文）
+    - 带数据类型的请求/响应模式
+    - 示例请求和响应
+    - 可能的错误代码和消息
+3. **数据模型**
+    - 定义所有数据模型和模式
+    - 包含字段描述和约束
+    - 显示模型之间的关系
+    - 提供示例负载
+4. **使用示例**
+    - 常见用例场景
+    - SDK 和客户端库示例
+    - CURL 命令示例
+    - 错误处理示例
 
-## API Documentation Checklist
+## API 文档清单
 
-- [ ] API overview complete
-- [ ] Endpoints documented
-- [ ] Data models defined
-- [ ] Usage examples provided
-- [ ] Documentation formatted per project standards
+- [ ] API 概述完整
+- [ ] 端点已记录
+- [ ] 数据模型已定义
+- [ ] 使用示例已提供
+- [ ] 文档按项目标准格式化
+

@@ -1,28 +1,29 @@
-# Setup New Feature
+# 设置新功能
 
-## Overview
+## 概述
 
-Systematically set up a new feature from initial planning through to implementation structure.
+从初始规划到实施结构，系统地设置新功能。
 
-## Steps
+## 步骤
 
-1. **Define requirements**
-    - Clarify feature scope and goals
-    - Identify user stories and acceptance criteria
-    - Plan technical approach
-2. **Create feature branch**
-    - Branch from main/develop
-    - Set up local development environment
-    - Configure any new dependencies
-3. **Plan architecture**
-    - Design data models and APIs
-    - Plan UI components and flow
-    - Consider testing strategy
+1. **定义需求**
+    - 明确功能范围和目标
+    - 识别用户故事和验收标准
+    - 规划技术方法
+2. **创建功能分支**
+    - 从 main/develop 分支
+    - 设置本地开发环境
+    - 配置任何新依赖
+3. **规划架构**
+    - 设计数据模型和 API
+    - 规划 UI 组件和流程
+    - 考虑测试策略
 
-## Setup New Feature Checklist
+## 设置新功能清单
 
-- [ ] Requirements documented
-- [ ] User stories written
-- [ ] Technical approach planned
-- [ ] Feature branch created
-- [ ] Development environment ready
+- [ ] 需求已记录
+- [ ] 用户故事已编写
+- [ ] 技术方法已规划
+- [ ] 功能分支已创建
+- [ ] 开发环境就绪
+

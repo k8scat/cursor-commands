@@ -1,38 +1,39 @@
-# Debug Issue
+# 调试问题
 
-## Overview
+## 概述
 
-Help debug the current issue in the code by walking through the debugging process systematically and providing clear, actionable solutions.
+通过系统地完成调试过程来帮助调试代码中的当前问题，并提供清晰、可操作的解决方案。
 
-## Steps
+## 步骤
 
-1. **Problem Analysis**
-    - Identify the specific problem or error
-    - Understand the expected vs actual behavior
-    - Trace the execution flow to find the root cause
-2. **Debugging Strategy**
-    - Add appropriate logging statements
-    - Suggest debugging tools and techniques
-    - Identify key variables and states to monitor
-    - Recommend breakpoint locations
-3. **Solution Approach**
-    - Propose potential fixes with explanations
-    - Consider multiple solution approaches
-    - Evaluate trade-offs of different approaches
-    - Provide step-by-step resolution plan
-4. **Prevention**
-    - Suggest ways to prevent similar issues
-    - Recommend additional tests or checks
-    - Identify code patterns that could be improved
+1. **问题分析**
+    - 识别具体的问题或错误
+    - 理解预期行为与实际行为的差异
+    - 追踪执行流程以找到根本原因
+2. **调试策略**
+    - 添加适当的日志语句
+    - 建议调试工具和技术
+    - 识别要监控的关键变量和状态
+    - 推荐断点位置
+3. **解决方案方法**
+    - 提出带解释的潜在修复方案
+    - 考虑多种解决方案方法
+    - 评估不同方法的权衡
+    - 提供逐步解决计划
+4. **预防**
+    - 建议防止类似问题的方法
+    - 推荐额外的测试或检查
+    - 识别可以改进的代码模式
 
-## Debug Issue Checklist
+## 调试问题清单
 
-- [ ] Identified the specific problem or error
-- [ ] Understood expected vs actual behavior
-- [ ] Traced execution flow to find root cause
-- [ ] Added appropriate logging statements
-- [ ] Proposed potential fixes with explanations
-- [ ] Evaluated trade-offs of different approaches
-- [ ] Provided step-by-step resolution plan
-- [ ] Suggested ways to prevent similar issues
-- [ ] Recommended additional tests or checks
+- [ ] 已识别具体的问题或错误
+- [ ] 已理解预期行为与实际行为的差异
+- [ ] 已追踪执行流程以找到根本原因
+- [ ] 已添加适当的日志语句
+- [ ] 已提出带解释的潜在修复方案
+- [ ] 已评估不同方法的权衡
+- [ ] 已提供逐步解决计划
+- [ ] 已建议防止类似问题的方法
+- [ ] 已推荐额外的测试或检查
+

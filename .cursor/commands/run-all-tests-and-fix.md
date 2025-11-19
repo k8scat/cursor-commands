@@ -1,29 +1,29 @@
-# Run All Tests and Fix Failures
+# 运行所有测试并修复失败
 
-## Overview
+## 概述
 
-Execute the full test suite and systematically fix any failures, ensuring code
-quality and functionality.
+执行完整的测试套件并系统地修复任何失败，确保代码质量和功能性。
 
-## Steps
+## 步骤
 
-1. **Run test suite**
-    - Execute all tests in the project
-    - Capture output and identify failures
-    - Check both unit and integration tests
-2. **Analyze failures**
-    - Categorize by type: flaky, broken, new failures
-    - Prioritize fixes based on impact
-    - Check if failures are related to recent changes
-3. **Fix issues systematically**
-    - Start with the most critical failures
-    - Fix one issue at a time
-    - Re-run tests after each fix
+1. **运行测试套件**
+    - 执行项目中的所有测试
+    - 捕获输出并识别失败
+    - 检查单元测试和集成测试
+2. **分析失败**
+    - 按类型分类：不稳定、损坏、新失败
+    - 根据影响确定修复优先级
+    - 检查失败是否与最近的更改相关
+3. **系统地修复问题**
+    - 从最关键的失败开始
+    - 一次修复一个问题
+    - 每次修复后重新运行测试
 
-## Test Recovery Checklist
+## 测试恢复清单
 
-- [ ] Full test suite executed
-- [ ] Failures categorized and tracked
-- [ ] Root causes resolved
-- [ ] Tests re-run with passing results
-- [ ] Follow-up improvements noted
+- [ ] 已执行完整的测试套件
+- [ ] 已对失败进行分类和跟踪
+- [ ] 已解决根本原因
+- [ ] 测试重新运行并通过
+- [ ] 已注意后续改进
+

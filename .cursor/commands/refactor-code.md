@@ -1,35 +1,36 @@
-# Refactor Code
+# 重构代码
 
-## Overview
+## 概述
 
-Refactor the selected code to improve its quality while maintaining the same functionality, providing the refactored code with explanations of the improvements made.
+重构选定的代码以提高其质量，同时保持相同的功能，提供重构后的代码并解释所做的改进。
 
-## Steps
+## 步骤
 
-1. **Code Quality Improvements**
-    - Extract reusable functions or components
-    - Eliminate code duplication
-    - Improve variable and function naming
-    - Simplify complex logic and reduce nesting
-2. **Performance Optimizations**
-    - Identify and fix performance bottlenecks
-    - Optimize algorithms and data structures
-    - Reduce unnecessary computations
-    - Improve memory usage
-3. **Maintainability**
-    - Make the code more readable and self-documenting
-    - Add appropriate comments where needed
-    - Follow SOLID principles and design patterns
-    - Improve error handling and edge case coverage
+1. **代码质量改进**
+    - 提取可重用的函数或组件
+    - 消除代码重复
+    - 改进变量和函数命名
+    - 简化复杂逻辑并减少嵌套
+2. **性能优化**
+    - 识别并修复性能瓶颈
+    - 优化算法和数据结构
+    - 减少不必要的计算
+    - 改善内存使用
+3. **可维护性**
+    - 使代码更可读和自文档化
+    - 在需要时添加适当的注释
+    - 遵循 SOLID 原则和设计模式
+    - 改进错误处理和边缘情况覆盖
 
-## Refactor Code Checklist
+## 重构代码清单
 
-- [ ] Extracted reusable functions or components
-- [ ] Eliminated code duplication
-- [ ] Improved variable and function naming
-- [ ] Simplified complex logic and reduced nesting
-- [ ] Identified and fixed performance bottlenecks
-- [ ] Optimized algorithms and data structures
-- [ ] Made code more readable and self-documenting
-- [ ] Followed SOLID principles and design patterns
-- [ ] Improved error handling and edge case coverage
+- [ ] 已提取可重用的函数或组件
+- [ ] 已消除代码重复
+- [ ] 已改进变量和函数命名
+- [ ] 已简化复杂逻辑并减少嵌套
+- [ ] 已识别并修复性能瓶颈
+- [ ] 已优化算法和数据结构
+- [ ] 已使代码更可读和自文档化
+- [ ] 已遵循 SOLID 原则和设计模式
+- [ ] 已改进错误处理和边缘情况覆盖
+

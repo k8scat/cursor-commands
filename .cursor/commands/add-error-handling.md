@@ -1,40 +1,41 @@
-# Add Error Handling
+# 添加错误处理
 
-## Overview
+## 概述
 
-Implement comprehensive error handling for the current code to make it robust and resilient to failures while maintaining good user experience.
+为当前代码实现全面的错误处理，使其健壮且能够抵御故障，同时保持良好的用户体验。
 
-## Steps
+## 步骤
 
-1. **Error Detection**
-    - Identify potential failure points and edge cases
-    - Find unhandled exceptions and error conditions
-    - Detect missing validation and boundary checks
-    - Analyze async operations and network calls
-2. **Error Handling Strategy**
-    - Implement try-catch blocks where appropriate
-    - Add input validation and sanitization
-    - Create meaningful error messages and logging
-    - Design graceful degradation for non-critical failures
-3. **Recovery Mechanisms**
-    - Implement retry logic for transient failures
-    - Add fallback options for service unavailability
-    - Create circuit breakers for external dependencies
-    - Design proper error propagation and handling
-4. **User Experience**
-    - Provide clear error messages to users
-    - Implement proper error status codes for APIs
-    - Add loading states and error boundaries for UI
-    - Include helpful suggestions for error resolution
+1. **错误检测**
+    - 识别潜在的故障点和边缘情况
+    - 查找未处理的异常和错误条件
+    - 检测缺失的验证和边界检查
+    - 分析异步操作和网络调用
+2. **错误处理策略**
+    - 在适当的地方实现 try-catch 块
+    - 添加输入验证和清理
+    - 创建有意义的错误消息和日志记录
+    - 为非关键故障设计优雅降级
+3. **恢复机制**
+    - 为瞬态故障实现重试逻辑
+    - 为服务不可用添加后备选项
+    - 为外部依赖创建熔断器
+    - 设计适当的错误传播和处理
+4. **用户体验**
+    - 向用户提供清晰的错误消息
+    - 为 API 实现适当的错误状态码
+    - 为 UI 添加加载状态和错误边界
+    - 包含有助于解决错误的建议
 
-## Add Error Handling Checklist
+## 添加错误处理清单
 
-- [ ] Identified all potential failure points and edge cases
-- [ ] Implemented try-catch blocks where appropriate
-- [ ] Added input validation and sanitization
-- [ ] Created meaningful error messages and logging
-- [ ] Implemented retry logic for transient failures
-- [ ] Added fallback options and circuit breakers
-- [ ] Provided clear error messages to users
-- [ ] Implemented proper error status codes for APIs
-- [ ] Added loading states and error boundaries for UI
+- [ ] 已识别所有潜在的故障点和边缘情况
+- [ ] 在适当的地方实现了 try-catch 块
+- [ ] 添加了输入验证和清理
+- [ ] 创建了有意义的错误消息和日志记录
+- [ ] 为瞬态故障实现了重试逻辑
+- [ ] 添加了后备选项和熔断器
+- [ ] 向用户提供了清晰的错误消息
+- [ ] 为 API 实现了适当的错误状态码
+- [ ] 为 UI 添加了加载状态和错误边界
+

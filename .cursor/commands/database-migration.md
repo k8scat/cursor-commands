@@ -1,40 +1,41 @@
-# Database Migration
+# 数据库迁移
 
-## Overview
+## 概述
 
-Help create and manage database migrations, generating complete migration files following the project's database framework conventions.
+帮助创建和管理数据库迁移，遵循项目的数据库框架约定生成完整的迁移文件。
 
-## Steps
+## 步骤
 
-1. **Migration Analysis**
-    - Review current database schema changes needed
-    - Identify data transformation requirements
-    - Check for potential data loss or corruption risks
-    - Analyze performance impact of schema changes
-2. **Migration Script Generation**
-    - Create up and down migration scripts
-    - Include proper indexing and constraint management
-    - Add data migration logic where needed
-    - Implement rollback procedures
-3. **Best Practices**
-    - Ensure migrations are atomic and reversible
-    - Add proper error handling and validation
-    - Include progress monitoring for large datasets
-    - Consider zero-downtime deployment strategies
-4. **Testing Strategy**
-    - Create test data scenarios
-    - Verify migration on staging environment
-    - Plan rollback procedures and testing
-    - Document deployment steps and timing
+1. **迁移分析**
+    - 审查当前需要的数据库架构更改
+    - 识别数据转换要求
+    - 检查潜在的数据丢失或损坏风险
+    - 分析架构更改的性能影响
+2. **迁移脚本生成**
+    - 创建升级和降级迁移脚本
+    - 包含适当的索引和约束管理
+    - 在需要时添加数据迁移逻辑
+    - 实施回滚程序
+3. **最佳实践**
+    - 确保迁移是原子的和可逆的
+    - 添加适当的错误处理和验证
+    - 为大型数据集包含进度监控
+    - 考虑零停机部署策略
+4. **测试策略**
+    - 创建测试数据场景
+    - 在预发环境验证迁移
+    - 规划回滚程序和测试
+    - 记录部署步骤和时间安排
 
-## Database Migration Checklist
+## 数据库迁移清单
 
-- [ ] Reviewed schema changes and data transformation requirements
-- [ ] Checked for potential data loss or corruption risks
-- [ ] Created up and down migration scripts
-- [ ] Included proper indexing and constraint management
-- [ ] Ensured migrations are atomic and reversible
-- [ ] Added error handling and validation
-- [ ] Created test data scenarios
-- [ ] Verified migration on staging environment
-- [ ] Documented deployment steps and timing
+- [ ] 已审查架构更改和数据转换要求
+- [ ] 已检查潜在的数据丢失或损坏风险
+- [ ] 已创建升级和降级迁移脚本
+- [ ] 已包含适当的索引和约束管理
+- [ ] 已确保迁移是原子的和可逆的
+- [ ] 已添加错误处理和验证
+- [ ] 已创建测试数据场景
+- [ ] 已在预发环境验证迁移
+- [ ] 已记录部署步骤和时间安排
+

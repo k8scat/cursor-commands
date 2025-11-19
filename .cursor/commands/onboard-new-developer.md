@@ -1,26 +1,27 @@
-# Onboard New Developer
+# 新开发者入职
 
-## Overview
+## 概述
 
-Comprehensive onboarding process to get a new developer up and running quickly.
+全面的入职流程，帮助新开发者快速上手并运行。
 
-## Steps
+## 步骤
 
-1. **Environment setup**
-    - Install required tools
-    - Set up development environment
-    - Configure IDE and extensions
-    - Set up git and SSH keys
-2. **Project familiarization**
-    - Review project structure
-    - Understand architecture
-    - Read key documentation
-    - Set up local database
+1. **环境设置**
+    - 安装所需工具
+    - 设置开发环境
+    - 配置 IDE 和扩展
+    - 设置 git 和 SSH 密钥
+2. **项目熟悉**
+    - 审查项目结构
+    - 理解架构
+    - 阅读关键文档
+    - 设置本地数据库
 
-## Onboarding Checklist
+## 入职清单
 
-- [ ] Development environment ready
-- [ ] All tests passing
-- [ ] Can run application locally
-- [ ] Database set up and working
-- [ ] First PR submitted
+- [ ] 开发环境就绪
+- [ ] 所有测试通过
+- [ ] 可以在本地运行应用程序
+- [ ] 数据库已设置并正常工作
+- [ ] 已提交第一个 PR
+
